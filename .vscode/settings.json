@@ -1,0 +1,22 @@
+{
+  "[markdown]": {
+    "editor.wordWrap": "on",
+    "editor.rulers": [100],
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
+    }
+  },
+
+  "markdown.preview.breaks": true,
+
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+
+  "editor.formatOnSave": false,
+
+  "outline.showProperties": true,
+
+  "cSpell.language": "en,en-US"
+}

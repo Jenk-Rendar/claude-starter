@@ -1,0 +1,14 @@
+.DS_Store
+*.swp
+.idea/
+
+# .vscode: commit shared config, ignore per-user artifacts
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Inbound view symlinks — source of truth lives in ~/.claude/
+project-memory/

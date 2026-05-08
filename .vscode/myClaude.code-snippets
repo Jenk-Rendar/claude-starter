@@ -1,0 +1,107 @@
+{
+  "New ADR": {
+    "scope": "markdown",
+    "prefix": "adr",
+    "description": "Scaffold a new Architecture Decision Record",
+    "body": [
+      "# ${1:NNNN}. ${2:Decision title}",
+      "",
+      "**Status:** Proposed",
+      "**Date:** ${CURRENT_YEAR}-${CURRENT_MONTH}-${CURRENT_DATE}",
+      "",
+      "## Context",
+      "$3",
+      "",
+      "## Decision",
+      "$4",
+      "",
+      "## Consequences",
+      "",
+      "**Positive:**",
+      "- $5",
+      "",
+      "**Negative / tradeoffs:**",
+      "- $6",
+      "",
+      "## Alternatives considered",
+      "- $0"
+    ]
+  },
+
+  "New prompt pattern": {
+    "scope": "markdown",
+    "prefix": "prompt",
+    "description": "Scaffold a new reusable prompt pattern",
+    "body": [
+      "# ${1:Pattern name}",
+      "",
+      "## When to use",
+      "$2",
+      "",
+      "## Prompt template",
+      "",
+      "> $3",
+      "",
+      "## Follow-up variants",
+      "- $0"
+    ]
+  },
+
+  "Skill frontmatter": {
+    "scope": "markdown",
+    "prefix": "skill",
+    "description": "Frontmatter + heading for a new skill.md",
+    "body": [
+      "---",
+      "name: ${1:skill-name}",
+      "description: ${2:one-line trigger description}",
+      "---",
+      "",
+      "# $1",
+      "",
+      "$0"
+    ]
+  },
+
+  "Slash command frontmatter": {
+    "scope": "markdown",
+    "prefix": "cmd",
+    "description": "Frontmatter + heading for a new slash command",
+    "body": [
+      "---",
+      "name: ${1:command-name}",
+      "description: ${2:one-line description}",
+      "---",
+      "",
+      "# $1",
+      "",
+      "$0"
+    ]
+  },
+
+  "New postmortem": {
+    "scope": "markdown",
+    "prefix": "postmortem",
+    "description": "Scaffold an incident postmortem",
+    "body": [
+      "# Incident: ${1:short name}",
+      "",
+      "**Date:** ${CURRENT_YEAR}-${CURRENT_MONTH}-${CURRENT_DATE}",
+      "**Duration:** ${2:HH:MM – HH:MM UTC}",
+      "**Severity:** ${3:Sev2}",
+      "",
+      "## Summary",
+      "$4",
+      "",
+      "## Impact",
+      "- **Users affected:** $5",
+      "- **Services affected:** $6",
+      "",
+      "## Root cause",
+      "$7",
+      "",
+      "## Action items",
+      "- [ ] $0"
+    ]
+  }
+}
